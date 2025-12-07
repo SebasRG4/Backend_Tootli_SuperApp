@@ -1,0 +1,25 @@
+[90m= [39m[34;4mApp\Models\Vendor[39;24m {#8112
+    [34mid[39m: [35m1[39m,
+    [34mf_name[39m: "[32mFarmacia[39m",
+    [34ml_name[39m: "[32mDG[39m",
+    [34mphone[39m: "[32m+15539391036[39m",
+    [34memail[39m: "[32mfarmaciadg@califood.mx[39m",
+    [34memail_verified_at[39m: [36mnull[39m,
+    #[33mpassword[39m: "[32m$2y$10$xWpjz.cLgy8lhO4Z2T0qxue42MIjETmPufauOPRZmkw3/WpIb2RfS[39m",
+    #[33mremember_token[39m: [36mnull[39m,
+    [34mcreated_at[39m: "[32m2023-08-15 23:45:01[39m",
+    [34mupdated_at[39m: "[32m2023-09-20 22:17:12[39m",
+    [34mbank_name[39m: [36mnull[39m,
+    [34mbranch[39m: [36mnull[39m,
+    [34mholder_name[39m: [36mnull[39m,
+    [34maccount_no[39m: [36mnull[39m,
+    [34mimage[39m: [36mnull[39m,
+    [34mstatus[39m: [35m1[39m,
+    [34mfirebase_token[39m: [36mnull[39m,
+    #[33mauth_token[39m: [36mnull[39m,
+    [34mstorage[39m: [34;4mIlluminate\Database\Eloquent\Collection[39;24m {#8113
+      [34mall[39m: [],
+    },
+    +[1mimage_full_url[22m: "[32mhttps://califood.mx/public/assets/admin/img/160x160/img1.jpg[39m",
+  }
+
